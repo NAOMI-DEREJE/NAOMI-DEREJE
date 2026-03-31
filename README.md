@@ -44,7 +44,7 @@ I enjoy learning new technologies, solving problems, and building practical proj
 ---
 
 ##  Contact
-- GitHub: https://github.com/NAOMI-DEREJE
+- GitHub: https://github.com/naomi-dereje
 
 <!--
 **NAOMI-DEREJE/NAOMI-DEREJE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
